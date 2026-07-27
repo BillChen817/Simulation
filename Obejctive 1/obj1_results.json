@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "objective": 1,
+    "seed": 20260706,
+    "f0_GHz": 28.0,
+    "lambda_mm": 10.7068735
+  },
+  "gradient_check": {
+    "max_rel_err": 2.0505777131503173e-06,
+    "mean_rel_err": 5.3446570059952956e-08
+  },
+  "A": {
+    "lambda_mm": 10.7068735,
+    "f0_GHz": 28.0,
+    "k0": 586.8366061464709,
+    "n_layers": 5,
+    "atoms_per_layer": 64,
+    "n_side": 8,
+    "pitch_mm": 5.35343675,
+    "layer_gap_mm": 10.7068735,
+    "operator_norm_flat": 0.991088045644843,
+    "operator_norm_rand": 0.44223915908136113,
+    "superposition_error": 5.918414016263906e-16
+  },
+  "B": {
+    "n_atoms": 36,
+    "spectral_radius_C": 0.5499999999999996,
+    "rho_operating": 0.55,
+    "single_bounce_residual_pct": 11.841102803938428,
+    "double_bounce_residual_pct": 0.9084150346972794,
+    "residual_at_rho09_pct": 32.24738891496276,
+    "residual_at_C0_pct": 3.682779960022806e-28
+  },
+  "C": {
+    "task": "two interleaved spirals (strongly non-linear)",
+    "readout": "linear on 4 central detectors of |y|^2 (square-law)",
+    "detectors": 4,
+    "train_samples": 400,
+    "test_samples": 300,
+    "sim_train_acc": 1.0,
+    "sim_test_acc": 1.0,
+    "sim_untrained_features_acc": 0.6666666666666666,
+    "linear_baseline_acc": 0.625,
+    "final_loss": 0.0032416044396082603,
+    "trainable_phase_weights": 320
+  }
+}
